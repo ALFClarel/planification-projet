@@ -39,28 +39,60 @@
         </taskproperties>
         <task id="0" uid="697f25c4bb1a4ea1b6f198acb1e3f184" name="Application de commande en ligne" color="#8cb6ce" meeting="false" start="2026-12-07" duration="54" complete="0" expand="true">
             <task id="1" uid="edcd5d0e3dab46e0abfc554261c349fa" name="L1 Cadrage" color="#8cb6ce" meeting="false" start="2026-12-07" duration="5" complete="0" expand="true">
-                <task id="2" uid="eb1ff3482cab4442964a4d9b31e7c5e9" name="T1 Cahier des charges" color="#8cb6ce" meeting="false" start="2026-12-07" duration="5" complete="0" expand="true" />
-                <task id="3" uid="5efd8c42391c4885a58f15dccb25e93f" name="J1 Besoins validés" color="#000000" meeting="true" start="2026-12-07" duration="0" complete="0" expand="true" />
+                <task id="2" uid="eb1ff3482cab4442964a4d9b31e7c5e9" name="T1 Cahier des charges" color="#8cb6ce" meeting="false" start="2026-12-07" duration="5" complete="0" expand="true">
+                    <depend id="3" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="3" uid="5efd8c42391c4885a58f15dccb25e93f" name="J1 Besoins validés" color="#000000" meeting="true" start="2026-12-14" duration="0" complete="0" expand="true">
+                    <depend id="5" type="2" difference="0" hardness="Strong"/>
+                    <depend id="6" type="2" difference="0" hardness="Strong"/>
+                    <depend id="11" type="2" difference="0" hardness="Strong"/>
+                </task>
             </task>
-            <task id="4" uid="f8bbfab42a124017bf3aafa485998a03" name="L2 Conception" color="#8cb6ce" meeting="false" start="2026-12-07" duration="8" complete="0" expand="true">
-                <task id="5" uid="238d692800f34abfa1cbe32e40664311" name="T2 Maquettes des écrans" color="#8cb6ce" meeting="false" start="2026-12-07" duration="8" complete="0" expand="true" />
-                <task id="6" uid="10ccf953c5434c22be56131aa42321e5" name="T3 Modèle des données" color="#8cb6ce" meeting="false" start="2026-12-07" duration="6" complete="0" expand="true" />
-                <task id="7" uid="0a2b35044aba48d29e555ed44ddf29f5" name="J2 Choix du prestataire de paiement validé" color="#000000" meeting="true" start="2026-12-07" duration="0" complete="0" expand="true" />
+            <task id="4" uid="f8bbfab42a124017bf3aafa485998a03" name="L2 Conception" color="#8cb6ce" meeting="false" start="2026-12-14" duration="8" complete="0" expand="true">
+                <task id="5" uid="238d692800f34abfa1cbe32e40664311" name="T2 Maquettes des écrans" color="#8cb6ce" meeting="false" start="2026-12-14" duration="8" complete="0" expand="true">
+                    <depend id="9" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="6" uid="10ccf953c5434c22be56131aa42321e5" name="T3 Modèle des données" color="#8cb6ce" meeting="false" start="2026-12-14" duration="6" complete="0" expand="true">
+                    <depend id="7" type="2" difference="0" hardness="Strong"/>
+                    <depend id="9" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="7" uid="0a2b35044aba48d29e555ed44ddf29f5" name="J2 Choix du prestataire de paiement validé" color="#000000" meeting="true" start="2026-12-22" duration="0" complete="0" expand="true">
+                    <depend id="10" type="2" difference="0" hardness="Strong"/>
+                </task>
             </task>
-            <task id="8" uid="50b17f7d9b89453ab093ac3d3ec0c52d" name="L3 Réalisation" color="#8cb6ce" meeting="false" start="2026-12-07" duration="10" complete="0" expand="true">
-                <task id="9" uid="2b633f7f4857450ba7dc89f54fbbd971" name="T4 Écran de commande" color="#8cb6ce" meeting="false" start="2026-12-07" duration="10" complete="0" expand="true" />
-                <task id="10" uid="f751e8df93084f01a5d7fcd01f731e4b" name="T5 Intégration du paiement" color="#8cb6ce" meeting="false" start="2026-12-07" duration="6" complete="0" expand="true" />
-                <task id="11" uid="ca5aa18f4cab4db98f8c33d4bd5b363a" name="T6 Envoi des commandes à l'entrepôt" color="#8cb6ce" meeting="false" start="2026-12-07" duration="4" complete="0" expand="true" />
-                <task id="12" uid="c7a881f220dc427aae3d2c11daa6f037" name="T7 Mails de confirmation et historique" color="#8cb6ce" meeting="false" start="2026-12-07" duration="5" complete="0" expand="true" />
+            <task id="8" uid="50b17f7d9b89453ab093ac3d3ec0c52d" name="L3 Réalisation" color="#8cb6ce" meeting="false" start="2026-12-14" duration="26" complete="0" expand="true">
+                <task id="9" uid="2b633f7f4857450ba7dc89f54fbbd971" name="T4 Écran de commande" color="#8cb6ce" meeting="false" start="2026-12-24" duration="10" complete="0" expand="true">
+                    <depend id="10" type="2" difference="2" hardness="Strong"/>
+                    <depend id="12" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="10" uid="f751e8df93084f01a5d7fcd01f731e4b" name="T5 Intégration du paiement" color="#8cb6ce" meeting="false" start="2027-01-19" duration="6" complete="0" expand="true">
+                    <depend id="14" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="11" uid="ca5aa18f4cab4db98f8c33d4bd5b363a" name="T6 Envoi des commandes à l'entrepôt" color="#8cb6ce" meeting="false" start="2026-12-14" duration="4" complete="0" expand="true">
+                    <depend id="14" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="12" uid="c7a881f220dc427aae3d2c11daa6f037" name="T7 Mails de confirmation et historique" color="#8cb6ce" meeting="false" start="2027-01-15" duration="5" complete="0" expand="true">
+                    <depend id="14" type="2" difference="0" hardness="Strong"/>
+                </task>
             </task>
-            <task id="13" uid="7df27f78bed04e86b75d948d271d8c45" name="L4 Recette" color="#8cb6ce" meeting="false" start="2026-12-07" duration="8" complete="0" expand="true">
-                <task id="14" uid="2cca538084034625a7bfe8a2d2a0fd21" name="T8 Recette" color="#8cb6ce" meeting="false" start="2026-12-07" duration="8" complete="0" expand="true" />
-                <task id="15" uid="169742cd111747d18a71630996b4fe11" name="J3 Recette signée" color="#000000" meeting="true" start="2026-12-07" duration="0" complete="0" expand="true" />
+            <task id="13" uid="7df27f78bed04e86b75d948d271d8c45" name="L4 Recette" color="#8cb6ce" meeting="false" start="2027-01-27" duration="8" complete="0" expand="true">
+                <task id="14" uid="2cca538084034625a7bfe8a2d2a0fd21" name="T8 Recette" color="#8cb6ce" meeting="false" start="2027-01-27" duration="8" complete="0" expand="true">
+                    <depend id="15" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="15" uid="169742cd111747d18a71630996b4fe11" name="J3 Recette signée" color="#000000" meeting="true" start="2027-02-08" duration="0" complete="0" expand="true">
+                    <depend id="17" type="2" difference="0" hardness="Strong"/>
+                </task>
             </task>
-            <task id="16" uid="b848d94fdeab424fb84e1d3d73602d41" name="L5 Mise en service" color="#8cb6ce" meeting="false" start="2026-12-07" duration="54" complete="0" expand="true">
-                <task id="17" uid="6358bdee87d54c06870fd7aeb165db92" name="T9 Installation en production" color="#8cb6ce" meeting="false" start="2026-12-07" duration="2" complete="0" expand="true" />
-                <task id="18" uid="255f6bb35ad64c41b03738cbe4584e04" name="T10 Formation de l'équipe de l'entrepôt" color="#8cb6ce" meeting="false" start="2026-12-07" duration="4" complete="0" expand="true" />
-                <task id="19" uid="f380f2076d8d4984a4b1364043f00898" name="PROV Provision" color="#8cb6ce" meeting="false" start="2026-12-07" duration="9" complete="0" expand="true" />
+            <task id="16" uid="b848d94fdeab424fb84e1d3d73602d41" name="L5 Mise en service" color="#8cb6ce" meeting="false" start="2027-02-08" duration="15" complete="0" expand="true">
+                <task id="17" uid="6358bdee87d54c06870fd7aeb165db92" name="T9 Installation en production" color="#8cb6ce" meeting="false" start="2027-02-08" duration="2" complete="0" expand="true">
+                    <depend id="18" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="18" uid="255f6bb35ad64c41b03738cbe4584e04" name="T10 Formation de l'équipe de l'entrepôt" color="#8cb6ce" meeting="false" start="2027-02-10" duration="4" complete="0" expand="true">
+                    <depend id="19" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="19" uid="f380f2076d8d4984a4b1364043f00898" name="PROV Provision" color="#8cb6ce" meeting="false" start="2027-02-16" duration="9" complete="0" expand="true">
+                    <depend id="20" type="2" difference="0" hardness="Strong"/>
+                </task>
                 <task id="20" uid="5395bfe835474cbb9b75909df79b13e0" name="J4 Mise en service" color="#000000" meeting="true" start="2027-03-01" duration="0" complete="0" expand="true" />
             </task>
         </task>
