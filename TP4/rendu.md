@@ -55,6 +55,16 @@ Ressource dont la capacité est inférieure à la charge du mois : ANA en décem
 
 ## Bonus
 
-TP4.B1 (TP4/donnees.md, section « Bonus ») : TODO(TP4.B1)
+TP4.B1 (TP4/donnees.md, section « Bonus ») : Karim a 5 jours d’absence en janvier et 5 en février. Sa capacité passe à 7,5 jours-personne dans chacun des deux mois, pour une charge de 0 en janvier et de 2 en février. Aucun nouveau déficit.
 
-TP4.B2 (TP4/donnees.md, section « Bonus 2 ») : TODO(TP4.B2)
+TP4.B2 (TP4/donnees.md, section « Bonus 2 ») : Avec l’inventaire du 4 janvier, il reste 19 jours ouvrés en janvier.
+
+| Ressource | Capacité en janvier (jours-personne) |
+|---|---:|
+| ANA | 9,5 |
+| DEV1 | 19 |
+| DEV2 | 15,200000000000001 |
+| TEST | 14,25 |
+| KARIM | 9,5 |
+
+Aucun nouveau déficit.
