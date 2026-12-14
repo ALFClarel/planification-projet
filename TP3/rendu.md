@@ -44,3 +44,16 @@ Dans planning.gan, donnez à chaque tâche une personne du cas et sa part du tem
 La durée double à charge constante. T2 passe de 4 jours ouvrés à 100 % à 8 jours à 50 %.
 
 ## Bonus
+
+**B1.** Les durées optimistes totalisent 29 jours-personne, contre 44 avec la méthode à trois points. Le paiement peut prendre 13 jours-personne alors que son estimation optimiste est de 3 jours-personne.
+
+**B2.** Coûts à 500 € par jour-personne.
+
+| Lot | Coût |
+|---|---:|
+| Cadrage | 2 500 € |
+| Conception | 3 500 € |
+| Réalisation | 11 000 € |
+| Recette | 3 000 € |
+| Mise en service | 2 000 € |
+| **Total** | **22 000 €** |

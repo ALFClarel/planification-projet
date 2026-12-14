@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?><project name="Application de commande en ligne — GrandArome (fictif)" company="GrandArome (fictif)" webLink="" view-date="2026-12-07" view-index="0" version="3.4.3400" locale="fr">
     <description><![CDATA[Cas fictif, exercice pédagogique. Lancement le lundi 07/12/2026 ; mise en service imposée le lundi 01/03/2027.]]></description>
     <view zooming-state="default:3" id="gantt-chart">
-        <field id="tpd3" name="Nom" width="220" order="0"/>
-        <field id="tpd4" name="Date de début" width="90" order="1"/>
-        <field id="tpd5" name="Date de fin" width="90" order="2"/>
-        <field id="tpd6" name="Durée" width="50" order="3"/>
-        <field id="tpd9" name="Prédécesseurs" width="80" order="4"/>
+        <field id="tpd3" name="Nom" width="394" order="0"/>
+        <field id="tpd4" name="Date de début" width="124" order="1"/>
+        <field id="tpd5" name="Date de fin" width="124" order="2"/>
+        <field id="tpd6" name="Durée" width="62" order="3"/>
+        <field id="tpd9" name="Prédécesseurs" width="112" order="4"/>
+        <field id="tpd12" name="Coût" width="96" order="5"/>
     </view>
     <calendars>
         <day-types>
@@ -65,11 +66,21 @@
         </task>
     </tasks>
     <resources>
-        <resource id="0" name="Analyste" function="Default:1" contacts="" phone=""/>
-        <resource id="1" name="Développeur 1" function="Default:1" contacts="" phone=""/>
-        <resource id="2" name="Développeuse 2" function="Default:1" contacts="" phone=""/>
-        <resource id="3" name="Testeuse" function="Default:1" contacts="" phone=""/>
-        <resource id="4" name="Karim Caisse" function="Default:1" contacts="" phone=""/>
+        <resource id="0" name="Analyste" function="Default:1" contacts="" phone="">
+            <rate name="standard" value="500"/>
+        </resource>
+        <resource id="1" name="Développeur 1" function="Default:1" contacts="" phone="">
+            <rate name="standard" value="500"/>
+        </resource>
+        <resource id="2" name="Développeuse 2" function="Default:1" contacts="" phone="">
+            <rate name="standard" value="500"/>
+        </resource>
+        <resource id="3" name="Testeuse" function="Default:1" contacts="" phone="">
+            <rate name="standard" value="500"/>
+        </resource>
+        <resource id="4" name="Karim Caisse" function="Default:1" contacts="" phone="">
+            <rate name="standard" value="500"/>
+        </resource>
     </resources>
     <allocations>
         <allocation task-id="2" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
