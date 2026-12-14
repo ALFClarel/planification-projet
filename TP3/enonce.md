@@ -5,7 +5,7 @@ Thomas veut savoir combien de temps prend chaque tâche, et qui la fait. L'équi
 
 Ouvrez TP3/donnees.md et lisez-le jusqu'au bout : le compte rendu du « dev », à la fin, sert au TP.
 
-Votre planning.gan est en retard ou cassé ? Remplacez-le par TP3/depart.gan, le corrigé du TP précédent.
+Votre planning.gan est en retard ou cassé ? Remplacez-le par corriges/TP2.gan.
 
 Avant de commencer, reprenez dans planning.gan la WBS corrigée de TP3/donnees.md : mêmes lots, mêmes noms, et les ids T1 à T10 et J1 à J4.
 

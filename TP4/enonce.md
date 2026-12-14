@@ -5,7 +5,7 @@ Thomas se demande si l'équipe aura vraiment le temps, avec Noël et les congés
 
 Ouvrez TP4/donnees.md.
 
-Votre planning.gan est en retard ou cassé ? Remplacez-le par TP4/depart.gan, le corrigé du TP précédent.
+Votre planning.gan est en retard ou cassé ? Remplacez-le par corriges/TP3.gan.
 
 Vers la 60e minute, le formateur annonce un imprévu. Tenez-en compte dans votre travail.
 

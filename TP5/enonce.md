@@ -5,7 +5,7 @@ Thomas veut savoir quelles tâches ne doivent surtout pas glisser.
 
 Ouvrez TP5/donnees.md.
 
-Votre planning.gan est en retard ou cassé ? Remplacez-le par TP5/depart.gan, le corrigé du TP précédent.
+Votre planning.gan est en retard ou cassé ? Remplacez-le par corriges/TP4.gan.
 
 ## 1. Les liens (25 min)
 
@@ -50,7 +50,7 @@ Certains jours, un développeur a deux tâches en même temps : il ne pourra pas
 
 Ouvrez le dossier TP5-partie2 seulement après le débrief de la partie 1 : il en contient le corrigé. Ouvrez alors TP5-partie2/donnees-2.md.
 
-Votre planning.gan est en retard ou cassé ? Remplacez-le par TP5-partie2/depart.gan, le corrigé de la partie 1.
+Votre planning.gan est en retard ou cassé ? Remplacez-le par corriges/TP5-partie1.gan.
 
 ## 1. La surcharge (70 min)
 
