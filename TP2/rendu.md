@@ -17,14 +17,10 @@ Pour la date, écrivez 01/03/2027 pour la mise en service, et « à dater au TP5
 
 | jalon | date | decision | decideur |
 |---|---|---|---|
-| TODO(TP2.2-b) |  |  |  |
-| TODO(TP2.2-b) |  |  |  |
-| TODO(TP2.2-b) |  |  |  |
-| TODO(TP2.2-b) |  |  |  |
+| Besoins validés | à dater au TP5 | Valider le cahier des charges et lancer la conception. | Thomas |
+| Choix du prestataire de paiement validé | à dater au TP5 | Approuver le choix du prestataire de paiement et autoriser son intégration. | Nadège Moulin |
+| Recette signée | à dater au TP5 | Signer la recette et autoriser la mise en production. | Odile Grain |
+| Mise en service | 01/03/2027 | Autoriser l’ouverture de l’application aux cafés et restaurants clients. | Thomas |
 
 
 ## Bonus
-
-TODO(TP2.B1)
-
-
