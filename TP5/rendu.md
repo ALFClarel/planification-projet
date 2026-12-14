@@ -45,22 +45,24 @@ Durée du projet : 54 jours ouvrés.
 
 ## TP5.4 La surcharge
 
-Ressource surchargée et période : TODO(TP5.4-a)
+Ressource surchargée et période : Développeur 1 à 150 % du 14 au 17 décembre 2026 inclus, sur T3 (50 %) et T6 (100 %).
 
-Tâche décalée et nombre de jours : TODO(TP5.4-b)
+Tâche décalée et nombre de jours : T6, retard de 6 jours ouvrés sur le lien J1 → T6. T6 commence le 22 décembre.
 
-Date de fin du projet : TODO(TP5.4-c)
+Date de fin du projet : 1er mars 2027, comme avant le décalage. La surcharge disparaît.
 
 
 ## TP5.5 La baseline
 
 Dans planning.gan, enregistrez un état de référence après le décalage. Ses dates sont celles du planning après l'étape 1.
 
+La baseline enregistre le planning après le décalage. La mise en service reste au 1er mars 2027.
+
 
 ## Bonus
 
-TP5.B1 (bonus.md) : TODO(TP5.B1)
+TP5.B1 (bonus.md) : T7 au plus tôt : jours 16 à 21. Au plus tard : jours 26 à 31. Marge : 10 jours ouvrés. Le chemin critique et la durée de 54 jours ouvrés restent identiques. La développeuse 2 atteint 160 % du 6 au 12 janvier 2027 (5 jours ouvrés).
 
-TP5.B2 (bonus.md) : TODO(TP5.B2)
+TP5.B2 (bonus.md) : Renforcer l’équipe en transférant la moitié de T6 à un renfort pendant 4 jours. Le renfort représente 2 jours-personne, soit 1 000 € au tarif fictif de 500 € par jour-personne. Autre option : repousser T6 de 6 jours ouvrés. Si sa marge est nulle, la mise en service recule de 6 jours ouvrés, sans charge de travail supplémentaire. Le coût du retard reste à chiffrer.
 
-TP5.B3 (planning.gan) : TODO(TP5.B3)
+TP5.B3 (planning.gan) : Sans retard sur J1 → T6, T3 est confiée à la développeuse 2 à 50 %. La surcharge disparaît et la mise en service reste au 1er mars 2027. Le planning final reprend le décalage de T6 et l’affectation initiale de T3.
