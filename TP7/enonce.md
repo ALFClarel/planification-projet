@@ -5,6 +5,8 @@ Le prestataire annonce deux semaines de retard sur le module de paiement. Vous f
 
 Ouvrez TP7/donnees.md.
 
+Votre planning.gan est en retard ou cassé ? Remplacez-le par TP7/depart.gan, le corrigé du TP précédent.
+
 Le comité a accepté la demande de changement. Avant de commencer, mettez planning.gan à jour avec la baseline après comité (TP7/donnees.md), puis enregistrez un nouvel état de référence.
 
 ## 1. Le suivi (60 min)

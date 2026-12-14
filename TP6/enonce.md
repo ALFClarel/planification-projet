@@ -5,6 +5,8 @@ Odile, responsable qualité, a relu le planning : il manque les obligations, et 
 
 Ouvrez TP6/donnees.md.
 
+Votre planning.gan est en retard ou cassé ? Remplacez-le par TP6/depart.gan, le corrigé du TP précédent.
+
 Vers la 60e minute, le formateur annonce un imprévu. Tenez-en compte dans votre travail.
 
 ## 1. La liste de contrôle (55 min)

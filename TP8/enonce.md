@@ -5,6 +5,8 @@ L'application est en service. Thomas veut savoir ce qui s'est passé, et ce qu'o
 
 Ouvrez TP8/donnees.md.
 
+Votre planning.gan est en retard ou cassé ? Remplacez-le par TP8/depart.gan, le corrigé du TP précédent.
+
 ## 1. Prévu et réel (55 min)
 
 1. Pour chaque jalon du TP2, notez la date prévue (baseline), la date réelle (section « Le réel ») et l'écart en jours ouvrés.

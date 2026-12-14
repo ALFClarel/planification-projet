@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?><project name="Application de commande en ligne — GrandArome (fictif)" company="GrandArome (fictif)" webLink="" view-date="2026-12-07" view-index="0" version="3.4.3400" locale="fr">
+    <description><![CDATA[Cas fictif, exercice pédagogique. Lancement le lundi 07/12/2026 ; mise en service imposée le lundi 01/03/2027.]]></description>
+    <view zooming-state="default:3" id="gantt-chart">
+        <field id="tpd3" name="Nom" width="220" order="0"/>
+        <field id="tpd4" name="Date de début" width="90" order="1"/>
+        <field id="tpd5" name="Date de fin" width="90" order="2"/>
+        <field id="tpd6" name="Durée" width="50" order="3"/>
+        <field id="tpd9" name="Prédécesseurs" width="80" order="4"/>
+    </view>
+    <calendars>
+        <day-types>
+            <day-type id="0"/>
+            <day-type id="1"/>
+            <default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/>
+            <only-show-weekends value="false"/>
+            <overriden-day-types/>
+            <days/>
+        </day-types>
+        <date year="2026" month="12" date="25" type="HOLIDAY"><![CDATA[Jour férié]]></date>
+        <date year="2026" month="12" date="28" type="HOLIDAY"><![CDATA[Fermeture de GrandArome (fictif)]]></date>
+        <date year="2026" month="12" date="29" type="HOLIDAY"><![CDATA[Fermeture de GrandArome (fictif)]]></date>
+        <date year="2026" month="12" date="30" type="HOLIDAY"><![CDATA[Fermeture de GrandArome (fictif)]]></date>
+        <date year="2026" month="12" date="31" type="HOLIDAY"><![CDATA[Fermeture de GrandArome (fictif)]]></date>
+        <date year="2027" month="1" date="1" type="HOLIDAY"><![CDATA[Jour férié]]></date>
+    </calendars>
+    <tasks empty-milestones="true">
+        <taskproperties>
+            <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+            <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+            <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+            <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+            <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+            <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+            <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+            <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+            <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+            <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+        </taskproperties>
+        <task id="0" uid="92c7212fb56c599b91d1558a7d359470" name="Application de commande en ligne" color="#8cb6ce" meeting="false" start="2026-12-07" duration="54" complete="0" expand="true">
+            <task id="1" uid="58d392689f285f52be056c2af15a04ae" name="Cadrage" color="#8cb6ce" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
+                <task id="2" uid="56fd6c46c1115760a8f1a45fea9577c3" name="Cahier des charges" color="#8cb6ce" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
+                </task>
+                <task id="3" uid="9915f21bff1d5cbaa646b87461fe4b78" name="Besoins validés" color="#000000" meeting="true" start="2026-12-07" duration="0" complete="0" expand="true">
+                </task>
+            </task>
+            <task id="4" uid="2ee891646aad5c45b2ae418e870aca9a" name="Conception" color="#8cb6ce" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
+                <task id="5" uid="996f8eaf9dce53ab80d187bcbd66525c" name="Maquettes des écrans" color="#8cb6ce" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
+                </task>
+                <task id="6" uid="9e2b373c527b53149f066f3d47b3c2bb" name="Modèle des données" color="#8cb6ce" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
+                </task>
+                <task id="7" uid="d8ecaa8c3da55f52ad1a3fa5e2fc7acf" name="Choix du prestataire de paiement validé" color="#000000" meeting="true" start="2026-12-07" duration="0" complete="0" expand="true">
+                </task>
+            </task>
+            <task id="8" uid="b78d5afe895f5cae966aa89d47e47082" name="Réalisation" color="#8cb6ce" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
+                <task id="9" uid="ea42617b49ce530fbc6e73917e0beb50" name="Écran de commande" color="#8cb6ce" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
+                </task>
+                <task id="10" uid="1cef0e5d28f9584c824759fa04718154" name="Intégration du paiement" color="#8cb6ce" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
+                </task>
+                <task id="11" uid="677abd9af7495c69899b54445ca1c932" name="Envoi des commandes à l'entrepôt" color="#8cb6ce" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
+                </task>
+                <task id="12" uid="15f4df5811be560f96e21bc244185ee2" name="Mails de confirmation et historique" color="#8cb6ce" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
+                </task>
+            </task>
+            <task id="13" uid="d2d640d81fa2518fbba8d598f2d4be3d" name="Recette" color="#8cb6ce" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
+                <task id="14" uid="2f59615348725bac8cab889bffc2b6aa" name="Recette" color="#8cb6ce" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
+                </task>
+                <task id="15" uid="de9c73ad7bda5221950f1c56c72d6dae" name="Recette signée" color="#000000" meeting="true" start="2026-12-07" duration="0" complete="0" expand="true">
+                </task>
+            </task>
+            <task id="16" uid="f470e4c41da45985b7a5b5ab4230b81c" name="Mise en service" color="#8cb6ce" meeting="false" start="2026-12-07" duration="54" complete="0" expand="true">
+                <task id="17" uid="229865015d0958eba9a801227c177a7f" name="Installation en production" color="#8cb6ce" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
+                </task>
+                <task id="18" uid="e998c42c437158fca86adeaf6c7f9d21" name="Formation de l'équipe de l'entrepôt" color="#8cb6ce" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
+                </task>
+                <task id="20" uid="6536c847d6bf582c819366c8af6b3682" name="Mise en service" color="#000000" meeting="true" start="2027-03-01" duration="0" complete="0" expand="true">
+                </task>
+            </task>
+        </task>
+    </tasks>
+    <resources>
+        <resource id="0" name="Analyste" function="Default:1" contacts="" phone=""/>
+        <resource id="1" name="Développeur 1" function="Default:1" contacts="" phone=""/>
+        <resource id="2" name="Développeuse 2" function="Default:1" contacts="" phone=""/>
+        <resource id="3" name="Testeuse" function="Default:1" contacts="" phone=""/>
+        <resource id="4" name="Karim Caisse" function="Default:1" contacts="" phone=""/>
+    </resources>
+    <allocations>
+    </allocations>
+    <vacations>
+    </vacations>
+    <previous>
+    </previous>
+    <roles roleset-name="Default"/>
+</project>
