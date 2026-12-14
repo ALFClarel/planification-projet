@@ -95,6 +95,9 @@
         <allocation task-id="18" resource-id="4" function="Default:1" responsible="true" load="50.0"/>
     </allocations>
     <vacations>
+        <vacation start="2027-02-22" end="2027-02-25" resourceid="1"/>
+        <vacation start="2027-02-08" end="2027-02-10" resourceid="3"/>
+        <vacation start="2027-02-15" end="2027-02-20" resourceid="2"/>
     </vacations>
     <previous>
     </previous>
