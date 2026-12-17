@@ -11,13 +11,13 @@ Le comité a accepté la demande de changement. Avant de commencer, mettez plann
 
 ## 1. Le suivi (60 min)
 
-1. Dans le tableau « Suivi », écrivez une ligne par tâche commencée : le fait, le reste, puis l'avancement = fait ÷ (fait + reste), en %, arrondi à l'unité.
+1. Dans le tableau « Suivi », calculez l'avancement = fait ÷ (fait + reste), en %, arrondi à l'unité.
 2. Calculez l'écart en jours ouvrés : fin prévue − fin de la baseline. La fin prévue est le 15/01/2027 + le reste à faire. Une tâche finie garde sa date de la baseline.
 3. Saisissez l'avancement de chaque tâche dans GanttProject (propriétés, « Avancement »).
 
 Indice : T4 est annoncée « finie à 90 % » : calculez son avancement avec le fait et le reste.
 
-Attendu : aucune tâche sans reste à faire.
+Attendu : l'avancement de T4 sous les 90 % annoncés.
 
 ## 2. Le rapport (60 min)
 
